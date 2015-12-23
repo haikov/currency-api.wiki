@@ -1,6 +1,6 @@
 # Introduction
 
-You can access the api from '...'
+You can access the api from `http://currency.insider.by/api/{method}`
 
 For each request please provide the following headers:
 ```
@@ -11,7 +11,9 @@ Content-Type: application/json
 
 # Endpoints
 
-## [GET] `/currency/{type}`
+Take a look at loopback api explorer of this API: `http://currency.insider.by/explorer/`
+
+## [GET] `/currency/{name}`  [not implemented]
 
 The endpoint to get information about current currency exchange rates.
 
