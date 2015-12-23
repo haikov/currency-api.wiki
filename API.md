@@ -11,7 +11,7 @@ Content-Type: application/json
 
 # Endpoints
 
-Take a look at loopback api explorer of this API: `http://currency.insider.by/explorer/`
+Take a look at the loopback api explorer of this API: http://currency.insider.by/explorer/
 
 ## [GET] `/currency/{name}`  [not implemented]
 
